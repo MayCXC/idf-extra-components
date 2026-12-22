@@ -28,6 +28,6 @@ jobs:
       pull-requests: write
       checks: write
       actions: read
-    uses: espressif/esp-idf-projects-ci-workflow/.github/workflows/build_and_run_apps.yml@main
+    uses: espressif/esp-idf-projects-ci-workflow/.github/workflows/build_and_run_apps.yml@fix/skip_disable_tests_in_planning
     with:
       idf_versions: '["release-v5.3", "release-v5.4", "release-v5.5", "release-v6.0", "release-v6.1", "latest"]'
